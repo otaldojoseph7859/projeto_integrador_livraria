@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Livraria Online: catálogo escolar de livros.">
+    <title>
+      Livraria Online
+    </title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="faixa">
+      ✦ Sua próxima leitura começa aqui ✦
+    </div>
+    <div class="cabecalho" id="inicio">
+      <div class="largura cabecalho-linha">
+        <a class="marca" href="#inicio">
+          <img src="assets/logo-livro.svg" alt="Logo de livro aberto">
+          <span>
+            Livraria
+            <b>
+              Online
+            </b>
+            <small>
+              um universo de leituras
+            </small>
+          </span>
+        </a>
+        <button id="botao-menu" class="botao-menu" type="button">
+          Menu
+        </button>
+        <div class="menu" id="menu">
+          <a href="#inicio">
+            Início
+          </a>
+          <a href="#catalogo">
+            Catálogo
+          </a>
+          <a href="#categorias">
+            Categorias
+          </a>
+          <a href="#publicar">
+            Publicar livro
+          </a>
+        </div>
+        <div class="acoes">
+          <a href="#login">
+            Entrar
+          </a>
+          <a class="botao escuro" href="#cadastro">
+            Criar conta
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="hero">
+      <div class="largura hero-linha">
+        <div>
+          <p class="etiqueta">
+            Livraria Online · descubra sua próxima leitura
+          </p>
+          <h1>
+            Um livro para
+            <em>
+              cada momento.
+            </em>
+          </h1>
+          <p>
+            Explore histórias, conheça grandes ideias e encontre uma obra que combine com sua curiosidade.
+          </p>
+          <a class="botao amarelo" href="#catalogo">
+            Ver catálogo
+          </a>
+        </div>
+        <div class="livro-destaque">
+          <img src="assets/logo-livro.svg" alt="Livro aberto">
+          <strong>
+            Livraria
+            <br>
+            Online
+          </strong>
+        </div>
+      </div>
+    </div>
+    <div class="secao clara" id="categorias">
+      <div class="largura">
+        <p class="etiqueta">
+          Escolha por assunto
+        </p>
+        <h2>
+          Explore por
+          <em>
+            categorias.
+          </em>
+        </h2>
+        <div class="categorias">
+          <a href="#catalogo">
+            Ficção e clássicos
+          </a>
+          <a href="#catalogo">
+            Ideias e conhecimento
+          </a>
+          <a href="#catalogo">
+            Fantasia
+          </a>
+          <a href="#catalogo">
+            Ciência
+          </a>
+          <a href="#catalogo">
+            Ensaios
+          </a>
+          <a href="#catalogo">
+            História
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="secao" id="catalogo">
+      <div class="largura">
+        <p class="etiqueta">
+          Catálogo
+        </p>
+        <h2>
+          Encontre uma nova
+          <em>
+            leitura.
+          </em>
+        </h2>
+        <p class="texto">
+          Os 22 livros estão escritos diretamente neste HTML. O JavaScript só ajuda na busca e no menu do celular.
+        </p>
+        <div class="filtros">
+          <input id="pesquisa" type="text" placeholder="Pesquisar por título ou autor">
+          <select id="categoria">
+            <option value="">
+              Todas as categorias
+            </option>
+            <option value="ficção">
+              Ficção e clássicos
+            </option>
+            <option value="ideias">
+              Ideias e conhecimento
+            </option>
+            <option value="fantasia">
+              Fantasia
+            </option>
+            <option value="ciência">
+              Ciência
+            </option>
+            <option value="ensaios">
+              Ensaios
+            </option>
+          </select>
+        </div>
+        <p class="texto" id="mensagem">
+          22 livros encontrados.
+        </p>
+        <!-- Cada bloco abaixo é um livro. Assim, o conteúdo é fácil de localizar e explicar. -->
+        <div class="lista-livros">
+          <div class="card" data-info="diário anne frank memória história">
+            <img src="assets/covers/diario-de-anne-frank.png" alt="Capa de O Diário de Anne Frank">
+            <p>
+              Memória
+            </p>
+            <h3>
+              O Diário de Anne Frank
+            </h3>
+            <span>
+              Anne Frank
+            </span>
+            <strong>
+              R$ 49,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+          <div class="card" data-info="chopin scherzos música ideias">
+            <img src="assets/covers/chopin-scherzos.png" alt="Capa de Chopin Scherzos">
+            <p>
+              Música
+            </p>
+            <h3>
+              Chopin: Scherzos
+            </h3>
+            <span>
+              Frédéric Chopin
+            </span>
+            <strong>
+              R$ 89,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+          <div class="card" data-info="harry potter rowling fantasia ficção">
+            <img src="assets/covers/harry-potter-pedra-filosofal.png" alt="Capa de Harry Potter">
+            <p>
+              Fantasia
+            </p>
+            <h3>
+              Harry Potter
+            </h3>
+            <span>
+              J. K. Rowling
+            </span>
+            <strong>
+              R$ 54,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+          <div class="card" data-info="romeu julieta shakespeare ficção">
+            <img src="assets/covers/romeu-e-julieta.png" alt="Capa de Romeu e Julieta">
+            <p>
+              Tragédia
+            </p>
+            <h3>
+              Romeu e Julieta
+            </h3>
+            <span>
+              William Shakespeare
+            </span>
+            <strong>
+              R$ 39,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+          <div class="card" data-info="vidas secas graciliano ramos ficção">
+            <img src="assets/covers/vidas-secas.png" alt="Capa de Vidas Secas">
+            <p>
+              Literatura brasileira
+            </p>
+            <h3>
+              Vidas Secas
+            </h3>
+            <span>
+              Graciliano Ramos
+            </span>
+            <strong>
+              R$ 44,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+          <div class="card" data-info="sherlock holmes arthur conan doyle ficção">
+            <img src="assets/covers/sherlock-holmes-ilustrado.png" alt="Capa de Sherlock Holmes">
+            <p>
+              Policial
+            </p>
+            <h3>
+              Sherlock Holmes
+            </h3>
+            <span>
+              Arthur Conan Doyle
+            </span>
+            <strong>
+              R$ 79,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+          <div class="card" data-info="hobbit tolkien fantasia ficção">
+            <img src="assets/covers/o-hobbit.png" alt="Capa de O Hobbit">
+            <p>
+              Fantasia
+            </p>
+            <h3>
+              O Hobbit
+            </h3>
+            <span>
+              J. R. R. Tolkien
+            </span>
+            <strong>
+              R$ 49,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+          <div class="card" data-info="arte guerra sun tzu ideias">
+            <img src="assets/covers/a-arte-da-guerra.png" alt="Capa de A Arte da Guerra">
+            <p>
+              Estratégia
+            </p>
+            <h3>
+              A Arte da Guerra
+            </h3>
+            <span>
+              Sun Tzu
+            </span>
+            <strong>
+              R$ 34,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+          <div class="card" data-info="senhor anéis tolkien fantasia ficção">
+            <img src="assets/covers/o-senhor-dos-aneis.png" alt="Capa de O Senhor dos Anéis">
+            <p>
+              Fantasia
+            </p>
+            <h3>
+              O Senhor dos Anéis
+            </h3>
+            <span>
+              J. R. R. Tolkien
+            </span>
+            <strong>
+              R$ 89,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+          <div class="card" data-info="miseráveis victor hugo ficção história">
+            <img src="assets/covers/os-miseraveis-volume-2.png" alt="Capa de Os Miseráveis">
+            <p>
+              Romance histórico
+            </p>
+            <h3>
+              Os Miseráveis
+            </h3>
+            <span>
+              Victor Hugo
+            </span>
+            <strong>
+              R$ 59,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+          <div class="card" data-info="interpretação sonhos freud psicologia ideias">
+            <img src="assets/covers/a-interpretacao-dos-sonhos.png" alt="Capa de A Interpretação dos Sonhos">
+            <p>
+              Psicologia
+            </p>
+            <h3>
+              A Interpretação dos Sonhos
+            </h3>
+            <span>
+              Sigmund Freud
+            </span>
+            <strong>
+              R$ 54,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+          <div class="card" data-info="principia newton ciência ideias">
+            <img src="assets/covers/principia.png" alt="Capa de The Principia">
+            <p>
+              Ciência
+            </p>
+            <h3>
+              The Principia
+            </h3>
+            <span>
+              Isaac Newton
+            </span>
+            <strong>
+              R$ 99,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+          <div class="card" data-info="origem espécies darwin ciência">
+            <img src="assets/covers/a-origem-das-especies.png" alt="Capa de A Origem das Espécies">
+            <p>
+              Ciência
+            </p>
+            <h3>
+              A Origem das Espécies
+            </h3>
+            <span>
+              Charles Darwin
+            </span>
+            <strong>
+              R$ 69,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+          <div class="card" data-info="riqueza nações adam smith economia ideias">
+            <img src="assets/covers/a-riqueza-das-nacoes.png" alt="Capa de A Riqueza das Nações">
+            <p>
+              Economia
+            </p>
+            <h3>
+              A Riqueza das Nações
+            </h3>
+            <span>
+              Adam Smith
+            </span>
+            <strong>
+              R$ 79,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+          <div class="card" data-info="quatro amores c s lewis ensaios ideias">
+            <img src="https://down-br.img.susercontent.com/file/sg-11134201-23020-9ukg2ydalmnv09" alt="Capa de Os Quatro Amores">
+            <p>
+              Ensaios
+            </p>
+            <h3>
+              Os Quatro Amores
+            </h3>
+            <span>
+              C. S. Lewis
+            </span>
+            <strong>
+              R$ 49,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+          <div class="card" data-info="cartas diabo aprendiz c s lewis ficção">
+            <img src="https://acdn-us.mitiendanube.com/stores/005/152/293/products/2bd2c113edf28140fe1c759389d8ad7c-0abdcd107d9e0e82c517756677421282-1024-1024.webp" alt="Capa de Cartas de um Diabo a seu Aprendiz">
+            <p>
+              Ficção e sátira
+            </p>
+            <h3>
+              Cartas de um Diabo a seu Aprendiz
+            </h3>
+            <span>
+              C. S. Lewis
+            </span>
+            <strong>
+              R$ 44,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+          <div class="card" data-info="cristianismo puro simples c s lewis ensaios ideias">
+            <img src="https://static.wixstatic.com/media/62fbbf_aec699805f89481bba37b0b4eaec1281~mv2.png/v1/fill/w_814%2Ch_813%2Cal_c%2Cq_90%2Cenc_avif%2Cquality_auto/62fbbf_aec699805f89481bba37b0b4eaec1281~mv2.png" alt="Capa de Cristianismo Puro e Simples">
+            <p>
+              Ensaios
+            </p>
+            <h3>
+              Cristianismo Puro e Simples
+            </h3>
+            <span>
+              C. S. Lewis
+            </span>
+            <strong>
+              R$ 54,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+          <div class="card" data-info="leão feiticeira guarda roupa c s lewis fantasia ficção">
+            <img src="https://images.tcdn.com.br/img/img_prod/980922/180_cronicas_de_narnia_as_o_leao_a_feiticeira_e_o_guarda_roupa_33315_1_e385b3be3d9b2b960449e0aa0fc2c4af.jpg" alt="Capa de O Leão, a Feiticeira e o Guarda-Roupa">
+            <p>
+              Fantasia
+            </p>
+            <h3>
+              O Leão, a Feiticeira e o Guarda-Roupa
+            </h3>
+            <span>
+              C. S. Lewis
+            </span>
+            <strong>
+              R$ 39,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+          <div class="card" data-info="príncipe caspian c s lewis fantasia ficção">
+            <img src="https://down-br.img.susercontent.com/file/sg-11134201-7rdwp-lzyzo6gt4evuf0" alt="Capa de Príncipe Caspian">
+            <p>
+              Fantasia
+            </p>
+            <h3>
+              Príncipe Caspian
+            </h3>
+            <span>
+              C. S. Lewis
+            </span>
+            <strong>
+              R$ 39,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+          <div class="card" data-info="viagem peregrino alvorada c s lewis fantasia ficção">
+            <img src="https://down-br.img.susercontent.com/file/sg-11134201-823qq-mol62z3xhr0g9a" alt="Capa de A Viagem do Peregrino da Alvorada">
+            <p>
+              Fantasia
+            </p>
+            <h3>
+              A Viagem do Peregrino da Alvorada
+            </h3>
+            <span>
+              C. S. Lewis
+            </span>
+            <strong>
+              R$ 42,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+          <div class="card" data-info="manso humilde dane ortlund ensaios ideias">
+            <img src="https://cdn.awsli.com.br/2500x2500/324/324133/produto/297641125/manso-e-humilde-dane-ortlund---thomas-nelson---frente--1--4zt2uzb16y.jpg" alt="Capa de Manso e Humilde">
+            <p>
+              Ensaios
+            </p>
+            <h3>
+              Manso e Humilde
+            </h3>
+            <span>
+              Dane Ortlund
+            </span>
+            <strong>
+              R$ 49,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+          <div class="card" data-info="peregrino john bunyan ficção">
+            <img src="https://acdn-us.mitiendanube.com/stores/001/677/619/products/1963737879-livro-o-peregrino-john-bunyan-editora-kairos-sku-52103-capa-late-site-mi-jpg-08e10563200a5a916417653696826648-640-0.webp" alt="Capa de O Peregrino">
+            <p>
+              Alegoria e clássico
+            </p>
+            <h3>
+              O Peregrino
+            </h3>
+            <span>
+              John Bunyan
+            </span>
+            <strong>
+              R$ 39,90
+            </strong>
+            <button type="button">
+              Pedir demonstração
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="secao clara" id="publicar">
+      <div class="largura painel">
+        <div>
+          <p class="etiqueta">
+            Área demonstrativa
+          </p>
+          <h2>
+            Publicar um
+            <em>
+              livro.
+            </em>
+          </h2>
+          <p>
+            Este formulário apenas mostra uma mensagem. O catálogo está no HTML para ser mais simples de apresentar.
+          </p>
+        </div>
+        <form>
+          <label>
+            Título
+            <input required type="text">
+          </label>
+          <label>
+            Autor
+            <input required type="text">
+          </label>
+          <label>
+            Categoria
+            <input required type="text">
+          </label>
+          <button class="botao amarelo" type="submit">
+            Enviar demonstração
+          </button>
+        </form>
+      </div>
+    </div>
+    <div class="secao contas">
+      <div class="largura contas-linha">
+        <div class="caixa" id="login">
+          <div class="marca centro">
+            <img src="assets/logo-livro.svg" alt="Logo de livro aberto">
+            <span>
+              Livraria
+              <b>
+                Online
+              </b>
+            </span>
+          </div>
+          <h2>
+            Entrar
+          </h2>
+          <p>
+            Acesso demonstrativo.
+          </p>
+          <form>
+            <label>
+              Usuário
+              <input required type="text" placeholder="admin">
+            </label>
+            <label>
+              Senha
+              <input required type="password" placeholder="admin123">
+            </label>
+            <button class="botao amarelo" type="submit">
+              Entrar
+            </button>
+          </form>
+        </div>
+        <div class="caixa" id="cadastro">
+          <div class="marca centro">
+            <img src="assets/logo-livro.svg" alt="Logo de livro aberto">
+            <span>
+              Livraria
+              <b>
+                Online
+              </b>
+            </span>
+          </div>
+          <h2>
+            Criar conta
+          </h2>
+          <p>
+            Cadastro demonstrativo.
+          </p>
+          <form>
+            <label>
+              Nome
+              <input required type="text">
+            </label>
+            <label>
+              E-mail
+              <input required type="email">
+            </label>
+            <button class="botao amarelo" type="submit">
+              Criar conta
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="rodape">
+      <div class="largura rodape-linha">
+        <div>
+          <a class="marca marca-rodape" href="#inicio">
+            <img src="assets/logo-livro.svg" alt="Logo de livro aberto">
+            <span>
+              Livraria
+              <b>
+                Online
+              </b>
+              <small>
+                um universo de leituras
+              </small>
+            </span>
+          </a>
+          <p>
+            Projeto acadêmico demonstrativo.
+          </p>
+        </div>
+        <p>
+          ©
+          2026
+          Livraria Online
+          <br>
+          Sesc Senac
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
